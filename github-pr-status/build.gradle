@@ -24,7 +24,7 @@ repositories {
 
 dependencies {
     implementation project(":common")
-    implementation 'org.kohsuke:github-api:1.330'
+    implementation 'org.kohsuke:github-api:1.331'
 
     implementation(enforcedPlatform('com.fasterxml.jackson:jackson-bom:2.23.1'))
 }
